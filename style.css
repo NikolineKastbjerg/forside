@@ -1,0 +1,220 @@
+/* =================================
+   CSS RESET
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =================================
+   GLOBALS
+================================= */
+
+:root {
+  --red: #b85c45;
+  --dark-red: #4f0909;
+  --blue: #0b1160;
+  --yellow: #efe6a3;
+  --cream: #fdfbf0;
+}
+
+body {
+  background-color: var(--cream);
+}
+
+/* =================================
+   BURGER MENU
+================================= */
+
+.burger {
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+.burger .line {
+  background-color: var(--cream);
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.burger.active .line:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.burger.active .line:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.active .line:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* =================================
+   HERO
+================================= */
+
+.hero-title h1 {
+  font-family: "Londrina Solid", sans-serif;
+  color: var(--cream);
+  font-size: 3.7rem;
+  line-height: 0.9;
+  text-align: center;
+}
+
+/* =================================
+   TICKER
+================================= */
+
+.ticker {
+  background-color: var(--red);
+}
+
+.ticker p {
+  color: var(--cream);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8px;
+}
+
+.ticker img {
+  width: 12px;
+}
+
+/* =================================
+   OUR STORY
+================================= */
+
+.story h2 {
+  font-family: "Londrina Solid", sans-serif;
+  color: var(--blue);
+  font-size: 2.8rem;
+  line-height: 0.9;
+}
+
+.story p {
+  font-family: "Inter", sans-serif;
+  color: var(--blue);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.story p:last-child {
+  font-family: "Caveat", cursive;
+  font-size: 24px;
+  color: var(--red);
+}
+
+/* =================================
+   ALWAYS EVOLVING
+================================= */
+
+.evolving {
+  background-color: var(--yellow);
+}
+
+.evolving h2 {
+  font-family: "Londrina Solid", sans-serif;
+  color: var(--blue);
+  font-size: 2.8rem;
+  line-height: 0.9;
+}
+
+.evolving p {
+  font-family: "Inter", sans-serif;
+  color: var(--blue);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* =================================
+   GALLERY
+================================= */
+
+.gallery-item p {
+  font-family: "Caveat", cursive;
+  color: var(--red);
+  font-size: 18px;
+}
+
+.gallery-heading {
+  font-family: "Caveat", cursive;
+  color: var(--red);
+  font-size: 24px;
+  font-weight: 400;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+  background-color: var(--blue);
+  color: var(--cream);
+}
+
+/* VISIT SECTION */
+
+.footer-visit h2 {
+  font-family: "Londrina Solid", sans-serif;
+  font-size: 2.2rem;
+  color: var(--yellow);
+}
+
+.footer-button {
+  display: inline-block;
+  background-color: var(--cream);
+  color: var(--blue);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 30px;
+}
+
+/* DIVIDER */
+
+.footer-divider {
+  background-color: var(--cream);
+  opacity: 0.3;
+}
+
+/* BRAND */
+
+.footer-brand h2 {
+  font-family: "Londrina Solid", sans-serif;
+  font-size: 2rem;
+  color: var(--cream);
+}
+
+.footer-brand p {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  color: var(--cream);
+}
+
+/* FOOTER LINKS */
+
+.footer-column h3 {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9px;
+  font-weight: 400;
+  color: var(--cream);
+}
+
+.footer-column a {
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  color: var(--cream);
+  text-decoration: none;
+}
+
+/* COPYRIGHT */
+
+.footer-bottom p {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8px;
+  color: var(--cream);
+}
