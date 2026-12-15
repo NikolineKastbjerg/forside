@@ -1,0 +1,376 @@
+* {
+  margin: 5;
+  padding: 5;
+  box-sizing: border-box;
+}
+
+/* Alt teksten med forskellige fonts og styling*/
+
+h1 {
+  font-family: "Londrina Solid", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #0b1160;
+  font-size: 80px;
+  text-align: center;
+}
+
+h2 {
+  font-family: "Londrina Solid", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #0b1160;
+  font-size: 30px;
+}
+
+h3 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: #0b1160;
+  font-weight: bold;
+}
+
+p {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+/* Preorder gul box øverst på siden med Hart rundt logo*/
+
+.preorder_intro p {
+  text-align: center;
+}
+
+.preorder-box {
+  background-color: #efe6a3;
+  padding: 25px;
+  margin: 30px 0;
+  border-radius: 15px;
+}
+
+.preorder_logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.preorder_logo img {
+  width: 75px;
+  height: 70px;
+}
+
+/* Preorder kategorierne */
+.preorder-kategorier {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+/* Indiviuelle knapper 4 stk (all, bread, pastry & lunch)*/
+.preorder-kategorier button {
+  background-color: #fdfbf0;
+  color: #4f0909;
+  border: 2px solid #4f0909;
+  border-radius: 50px;
+  padding: 18px 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.preorder-kategorier .bread_active {
+  background-color: #aa4d38;
+  color: #fdfbf0;
+  border-color: #aa4d38;
+  border: 2px solid #4f0909;
+}
+
+/* Hover effect på kategori knapperne, så de skifter farve */
+.preorder-kategorier button:hover {
+  background-color: #aa4d38;
+  color: #fdfbf0;
+  border-color: #aa4d38;
+  border: 2px solid #4f0909;
+  cursor: pointer;
+}
+
+.preorder-kategorier button {
+  transition: 0.3s;
+}
+
+/* Hover effect på blå knap "ADD" i de gule bokse, så de skifter farve */
+.add:hover {
+  background-color: #94c6f2;
+  color: #11145a;
+}
+
+.knap_bluebox button:hover {
+  background-color: #efe6a3;
+  color: #11145a;
+}
+
+/* Produkternes grid i de gule bokse */
+.products {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* Produkt billeder */
+.product-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Sørger for, at billeder holder sig inden for rammen */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Produkt kort - de gule boxe */
+.product-card {
+  background-color: #efe6a3;
+  border-radius: 15px;
+  overflow: hidden;
+  min-width: 0;
+  padding-bottom: 15px;
+}
+
+/* Blå knapper i de gule bokse*/
+.add {
+  background-color: #0b1160;
+  color: #fdfbef;
+  border: 2px solid black;
+  border-radius: 50px;
+  padding: 10px 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 20px;
+}
+
+/* Pris og blå knap i de gule bokse*/
+.product_card_pris_knap {
+  display: grid;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+/* Read more knappen i de gule bokse*/
+.read_more {
+  background-color: transparent;
+  color: black;
+  border: none;
+  border-bottom: 1px solid black;
+  border-radius: 0;
+  padding: 5px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effekt på "read more" knap i de gule bokse, så de skifter farve*/
+.read_more:hover {
+  color: #4f0909;
+  border-bottom-color: #4f0909;
+  transform: translateY(-4px);
+}
+
+/* Afstand mellem teksten i de gule bokse*/
+.product-card h3,
+.product-card > p {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Blå box nederst på siden*/
+.blue_box {
+  background-color: #94c6f2;
+  padding: 25px;
+  margin-top: 40px;
+  border-radius: 15px;
+  color: #0b1160;
+}
+
+/* Tekst i blå boks nederst på siden*/
+.blue_box_text {
+  padding: 15px;
+  text-align: center;
+}
+
+/* Knap i den blå box nederst på siden*/
+.knap_bluebox button {
+  background-color: #0b1160;
+  color: #fdfbef;
+  border: 2px solid black;
+  border-radius: 50px;
+  padding: 10px 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Billede slideshow i blå boks*/
+
+.blue_box_billeder {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.blue_box_billeder img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  opacity: 0;
+  animation: billedeSkift 16s infinite;
+}
+
+/* Billedernes rækkefølge i slideshowet i blå boks */
+
+.blue_box_billeder img:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.blue_box_billeder img:nth-child(2) {
+  animation-delay: 4s;
+}
+
+.blue_box_billeder img:nth-child(3) {
+  animation-delay: 8s;
+}
+
+.blue_box_billeder img:nth-child(4) {
+  animation-delay: 12s;
+}
+
+/* Selve animationen i billed slideshow i blå boks*/
+
+@keyframes billedeSkift {
+  0% {
+    opacity: 0;
+  }
+
+  5% {
+    opacity: 1;
+  }
+
+  25% {
+    opacity: 1;
+  }
+
+  30% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+/* DESKTOP UDGAVE */
+
+/* Tape billedet med hand logo */
+@media screen and (min-width: 770px) {
+  .hand-logo {
+    width: 100%;
+  }
+
+  .hand-logo img {
+    width: 100%;
+    height: auto;
+  }
+}
+/* Preorder kategorier og gule bokse med produkter i */
+
+@media screen and (min-width: 770px) {
+  .preorder-kategorier {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 30px;
+  }
+  .products {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 80px;
+  }
+
+  .product_card_pris_knap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+  }
+}
+
+/* Blå boks nederst */
+@media screen and (min-width: 770px) {
+  .blue_box {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    overflow: visible;
+    height: 220px;
+    padding: 20px;
+  }
+
+  .blue_box_billeder {
+    width: 25%;
+    height: 300px;
+    flex-shrink: 0;
+    position: relative;
+    top: -5px;
+    transform: rotate(-7deg);
+    z-index: 2;
+  }
+
+  .blue_box_text {
+    flex: 1;
+    text-align: left;
+  }
+}
+
+/* Styling af Popover */
+#pop_up1,
+#pop_up2,
+#pop_up3,
+#pop_up4,
+#pop_up5,
+#pop_up6 {
+  background-color: #efe6a3;
+  border-radius: 20px;
+  color: #0b1160;
+  padding: 25px;
+}
+
+/* Mørk baggrund på popover */
+#pop_up1::backdrop {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+#pop_up2::backdrop {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+#pop_up3::backdrop {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+#pop_up4::backdrop {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+#pop_up5::backdrop {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+#pop_up6::backdrop {
+  background-color: rgba(0, 0, 0, 0.45);
+}
