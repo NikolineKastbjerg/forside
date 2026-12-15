@@ -27,7 +27,7 @@ img {
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: 270px;
-    margin: 0 12px;
+    margin: 90px 12px 0;
 }
 
 /* Hero-billede */
@@ -153,6 +153,25 @@ img {
 }
 
 
+/******************** PRE-ORDER KNAP ********************/
+
+.preorder {
+    display: inline-block;
+    color: #4F0909;
+    text-decoration: none;
+    font-size: 0.8rem;
+    padding: 6px 12px;
+    border-radius: 2rem;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 1px solid black;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
 /******************** BAGERIERNES LAYOUT ********************/
 
 /* Fælles afstand til kanten af sektionerne */
@@ -252,25 +271,6 @@ hr {
     height: 1px;
     background-color: #4F0909;
     margin: 0 0 17px;
-}
-
-
-/******************** PRE-ORDER KNAP ********************/
-
-.preorder {
-    display: inline-block;
-    color: #4F0909;
-    text-decoration: none;
-    font-size: 0.8rem;
-    padding: 6px 12px;
-    border-radius: 2rem;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    border: 1px solid black;
-    font-family: "DM Sans", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
 }
 
 
@@ -388,6 +388,274 @@ hr {
         grid-row: 1;
     }
 
+}
+
+
+
+/* =================================
+   BURGER MENU
+================================= */
+
+header {
+    position: relative;
+    background-color: #FDFBEF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 100;
+}
+
+/* Gør burger-menuen klikbar */
+.burger {
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+/* Burger-menuens streger og animation */
+.burger .line {
+  background-color: #4F0909;
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+/* Drejer den øverste streg */
+.burger.active .line:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+/* Skjuler den midterste streg */
+.burger.active .line:nth-child(2) {
+  opacity: 0;
+}
+
+/* Drejer den nederste streg */
+.burger.active .line:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* MENU */
+
+/* Regler for menuen på skærme under 801px */
+@media (max-width: 800px) {
+  /* Viser burger-menuen */
+  .burger {
+    display: block;
+  }
+
+  /* Skjuler den almindelige menu */
+  .menu_location {
+    display: none;
+  }
+
+  /* Udseende på den åbne menu */
+  nav.active .menu_location {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    padding: 25px;
+    list-style: none;
+    min-width: 180px;
+    background-color: #0B1160;
+   
+  }
+
+  /* Udseende på menupunkterne */
+  nav.active .menu_location a {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    color: #FDFBEF;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+}
+
+
+@media (min-width: 800px) {
+  /* HEADER / MENU */
+
+  /* Afstand rundt om headeren */
+  header {
+    padding: 25px 40px;
+  }
+
+  /* Logoets størrelse på desktop */
+  .logo img {
+    width: 100px;
+  }
+
+  /* Placering af menuen */
+  nav {
+    display: flex;
+    align-items: center;
+  }
+
+  /* Skjuler burger-menuen */
+  .burger {
+    display: none;
+  }
+
+  /* Viser menuens links på én linje */
+  .menu_location {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Udseende på menuens links */
+  .menu_location a {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 13px;
+    color: #0B1160;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+/* Footerens baggrundsfarve og tekstfarve */
+.footer {
+  background-color: #0b1160;
+  color: #FDFBEF;
+  width: 100%;
+  margin: 0;
+    margin-top: 120px;
+}
+
+/* VISIT SECTION */
+
+/* Overskriften i Visit-sektionen */
+.footer-visit h2 {
+  font-family: "Londrina Solid", sans-serif;
+  font-size: 2.2rem;
+  color: #efe6a3;
+}
+
+/* Udseende på knappen */
+.footer-button {
+  display: inline-block;
+  background-color: #FDFBEF;
+  color: #0b1160;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 30px;
+}
+
+/* DIVIDER */
+
+/* Farve og gennemsigtighed på skillelinjen */
+.footer-divider {
+  background-color: #FDFBEF;
+  opacity: 0.3;
+}
+
+/* BRAND */
+
+/* Brandoverskriftens udseende */
+.footer-brand h2 {
+  font-family: "Londrina Solid", sans-serif;
+  font-size: 2rem;
+  color: #FDFBEF;
+}
+
+/* Brandtekstens udseende */
+.footer-brand p {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  color: #FDFBEF;
+}
+
+/* FOOTER LINKS */
+
+/* Overskrifter over linkkolonnerne */
+.footer-column h3 {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9px;
+  font-weight: 400;
+  color: #FDFBEF;
+}
+
+/* Links i footerens kolonner */
+.footer-column a {
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  color: #FDFBEF;
+  text-decoration: none;
+}
+
+/* COPYRIGHT */
+
+/* Copyright-teksten nederst i footeren */
+.footer-bottom p {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8px;
+  color:#FDFBEF;
+}
+
+/* FOOTER */
+
+/* Afstand rundt om footeren */
+.footer {
+  padding: 25px 16px;
+}
+
+/* Placering af indholdet under Besøg os */
+.footer-visit {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 25px;
+}
+
+/* Størrelse på den vandrette streg */
+.footer-divider {
+  width: 100%;
+  height: 1px;
+}
+
+/* Afstand rundt om Hart Bageri-navnet og teksten */
+.footer-brand {
+  padding: 15px 0;
+}
+
+/* Links opdelt i tre kolonner */
+.footer-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  gap: 10px;
+  padding: 10px 0 25px;
+}
+
+/* Links placeret under hinanden */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Afstand over teksten nederst i footeren */
+.footer-bottom {
+  padding-top: 10px;
+}
+.footer h2,
+.footer h3,
+.footer p {
+    margin: 0;
 }
 
 /******************** LOCATION SIDE SLUT ********************/

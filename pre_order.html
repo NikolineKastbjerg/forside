@@ -28,224 +28,277 @@
 </head>
 
 <body>
-    <h1>BAKED WITH HART</h1>
-    <div class="hand-logo">
-        <img src="imgs/imgs_order/tape.webp" alt="Hart håndlogo">
-    </div>
-
-    <div class="preorder_intro">
-        <p>
-            Good things come to those who don't wait.
-            Pre-order your favourite bread and pastries
-            and pick them up at your local Hart.
-        </p>
-    </div>
-
-
-    <div class="preorder-box">
-
-        <div class="preorder_logo">
-            <h2>PRE-ORDER</h2>
-            <img src="imgs/imgs_order/logo.webp" alt="=Hart bageri logo">
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="./imgs/favicon_logo/red_logo.svg" alt="HARTlogo">
+            </a>
         </div>
 
-        <p>
-            Add your favourite items to the cart.
-            At checkout, choose your preferred Hart
-            location, pickup date and time.
-        </p>
-    </div>
+        <nav>
+            <ul class="menu_location">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="./about.html">ABOUT</a></li>
+                <li><a href="./location.html">LOCATIONS</a></li>
+                <li><a href="./pre_order.html">PRE-ORDER</a></li>
+            </ul>
+            <button class="burger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </nav>
 
-
-    <div class="preorder-kategorier">
-        <button>All products</button>
-        <button class="bread_active">Bread & Buns</button>
-        <button>Pastry & Cake</button>
-        <button>Lunch & Savoury</button>
-    </div>
-
-    <div class="products">
-
-        <div class="product-card">
-            <img src="imgs/imgs_order/brød1.webp" alt="City Loaf">
-            <h3>City Loaf</h3>
-
-            <div class="product_card_pris_knap">
-                <p>59 DKK</p>
-
-
-                <button class="read_more" popovertarget="pop_up1">Read more</button>
-                <button class="add">ADD +</button>
-
-            </div>
-
-            <div id="pop_up1" popover>
-                <h2>City Loaf</h2>
-                <p>Our signature sourdough bread made with a mix of French and Italian wheat flours and french grey
-                    sea salt.</p>
-                <p>59 DKK</p>
-                <p>Allergens: Gluten, Wheat</p>
-                <button class="read_more" popovertarget="pop_up1">Luk</button>
-            </div>
+    </header>
+    <main>
+        <h1>BAKED WITH <br> HART</h1>
+        <div class="hand-logo">
+            <img src="imgs/imgs_order/tape.webp" alt="Hart håndlogo">
         </div>
 
-
-
-
-        <div class="product-card">
-            <img src="imgs/imgs_order/brød2.webp" alt="Sesame City Loaf">
-            <h3>Sesame City Loaf</h3>
-
-            <div class="product_card_pris_knap">
-                <p>59 DKK</p>
-                <button class="read_more" popovertarget="pop_up2">Read more</button>
-                <button class="add">ADD +</button>
-            </div>
-
-            <div id="pop_up2" popover>
-                <h2>Sesame City Loaf</h1>
-                    <p>Our signature sourdough bread topped with sesame. Made with a mix of French and Italian wheat
-                        flours and french grey sea
-                        salt.</p>
-                    <p>59 DKK</p>
-                    <p>Allergens: Gluten, Wheat, Seeds</p>
-                    <button class="read_more" popovertarget="pop_up2">Luk</button>
-            </div>
-        </div>
-
-
-
-
-
-
-        <div class="product-card">
-            <img src="imgs/imgs_order/brød3.webp" alt="Everyday Rye">
-            <h3>Everyday Rye</h3>
-
-            <div class="product_card_pris_knap">
-                <p>50 DKK</p>
-
-
-                <button class="read_more" popovertarget="pop_up3">Read more</button>
-                <button class="add">ADD +</button>
-            </div>
-
-            <div id="pop_up3" popover>
-                <h2>Everyday Rye</h1>
-                    <p>Naturally leavened 100% rye tin loaf. It contains sunflower and flax seeds, along with freshly
-                        cooked rye berries.</p>
-                    <p>50 DKK</p>
-                    <p>Allergens: Gluten, Dairy, Seeds</p>
-                    <button class="read_more" popovertarget="pop_up3">Luk</button>
-            </div>
-        </div>
-
-
-
-
-
-        <div class="product-card">
-            <img src="imgs/imgs_order/brød4.webp" alt="Superseed bread">
-            <h3>Superseed</h3>
-
-            <div class="product_card_pris_knap">
-                <p>55 DKK</p>
-                <button class="read_more" popovertarget="pop_up4">Read more</button>
-                <button class="add">ADD +</button>
-            </div>
-
-            <div id="pop_up4" popover>
-                <h2>Superseed</h1>
-                    <p>Naturally leavened 100% rye tin loaf. Made with beer, malt sirup, sesame, pumpkin, flax and
-                        sunflower seeds, it contains
-                        more seeds than flour by weight.</p>
-                    <p>55 DKK</p>
-                    <p>Allergens: Gluten, Dairy, Seeds</p>
-                    <button class="read_more" popovertarget="pop_up4">Luk</button>
-            </div>
-        </div>
-
-
-
-
-        <div class="product-card">
-            <img src="imgs/imgs_order/brød5.webp" alt="Buns">
-            <h3>Bun</h3>
-
-            <div class="product_card_pris_knap">
-                <p>16 DKK</p>
-
-                <button class="read_more" popovertarget="pop_up5">Read more</button>
-                <button class="add">ADD +</button>
-            </div>
-
-            <div id="pop_up5" popover>
-                <h2>Bun</h1>
-                    <p>100% sourdough buns, with a bit of wholewheat flour for some extra flavour. We have three types:
-                        Mixed seeds, Sesame
-                        seeds or Plain Buns.</p>
-                    <p>16 DKK</p>
-                    <p>Allergens: Gluten, Wheat, Seeds</p>
-                    <button class="read_more" popovertarget="pop_up5">Luk</button>
-            </div>
-        </div>
-
-
-
-
-        <div class="product-card">
-            <img src="imgs/imgs_order/brød6.webp" alt="Bun with butter and cheese">
-            <h3>Bun With Butter And Cheese</h3>
-
-            <div class="product_card_pris_knap">
-                <p>39 DKK</p>
-                <button class="read_more" popovertarget="pop_up6">Read more</button>
-                <button class="add">ADD +</button>
-            </div>
-
-            <div id="pop_up6" popover>
-                <h2>Bun With Butter And Cheese</h1>
-                    <p>Our sourdough morning bun, cut in half. Spread with butter on both sides, and pieces of aged
-                        havarti cheese from Them
-                        Mejeri.</p>
-                    <p>39 DKK</p>
-                    <p>Allergens: Gluten, Dairy, Wheat, Seeds</p>
-                    <button class="read_more" popovertarget="pop_up6">Luk</button>
-            </div>
-        </div>
-
-    </div>
-
-
-
-
-
-
-
-    <section class="blue_box">
-
-        <div class="blue_box_billeder">
-            <img src="imgs/imgs_order/poser.webp" alt="Hart Bageri pose">
-            <img src="imgs/imgs_order/brød.webp" alt="Hart Bageri bread">
-            <img src="imgs/imgs_order/sticker.webp" alt="Hart Bageri sticker">
-            <img src="imgs/imgs_order/kopper.webp" alt="Hart Bageri kopper">
-        </div>
-
-
-
-        <div class="blue_box_text">
-            <h2>MADE BY HAND. BAKED WITH HART.</h2>
+        <div class="preorder_intro">
             <p>
-                A little love goes into everything we bake.
+                Good things come to those who don't wait.<br>
+                Pre-order your favourite bread and pastries
+                and pick them up at your local Hart.
             </p>
-            <div class="knap_bluebox">
-                <button>OUR STORY</button>
+        </div>
+
+
+        <div class="preorder-box">
+
+            <div class="preorder_logo">
+                <h2>PRE-ORDER</h2>
+                <img src="imgs/imgs_order/logo.webp" alt="=Hart bageri logo">
+            </div>
+
+            <p>
+                Add your favourite items to the cart.
+                At checkout, choose your preferred Hart
+                location, pickup date and time.
+            </p>
+        </div>
+
+
+        <div class="preorder-kategorier">
+            <button>All products</button>
+            <button class="bread_active">Bread & Buns</button>
+            <button>Pastry & Cake</button>
+            <button>Lunch & Savoury</button>
+        </div>
+
+        <div class="products">
+
+            <div class="product-card">
+                <img src="imgs/imgs_order/brød1.webp" alt="City Loaf">
+                <h3>City Loaf</h3>
+
+                <div class="product_card_pris_knap">
+                    <p>59 DKK</p>
+
+
+                    <button class="read_more" popovertarget="pop_up1">Read more</button>
+                    <button class="add">ADD +</button>
+
+                </div>
+
+                <div id="pop_up1" popover>
+                    <h2>City Loaf</h2>
+                    <p>Our signature sourdough bread made with a mix of French and Italian wheat flours and french grey
+                        sea salt.</p>
+                    <p>59 DKK</p>
+                    <p>Allergens: Gluten, Wheat</p>
+                    <button class="read_more" popovertarget="pop_up1">Luk</button>
+                </div>
+            </div>
+
+
+            <div class="product-card">
+                <img src="imgs/imgs_order/brød2.webp" alt="Sesame City Loaf">
+                <h3>Sesame City Loaf</h3>
+
+                <div class="product_card_pris_knap">
+                    <p>59 DKK</p>
+                    <button class="read_more" popovertarget="pop_up2">Read more</button>
+                    <button class="add">ADD +</button>
+                </div>
+
+                <div id="pop_up2" popover>
+                    <h2>Sesame City Loaf</h1>
+                        <p>Our signature sourdough bread topped with sesame. Made with a mix of French and Italian wheat
+                            flours and french grey sea
+                            salt.</p>
+                        <p>59 DKK</p>
+                        <p>Allergens: Gluten, Wheat, Seeds</p>
+                        <button class="read_more" popovertarget="pop_up2">Luk</button>
+                </div>
+            </div>
+
+
+
+            <div class="product-card">
+                <img src="imgs/imgs_order/brød3.webp" alt="Everyday Rye">
+                <h3>Everyday Rye</h3>
+
+                <div class="product_card_pris_knap">
+                    <p>50 DKK</p>
+
+
+                    <button class="read_more" popovertarget="pop_up3">Read more</button>
+                    <button class="add">ADD +</button>
+                </div>
+
+                <div id="pop_up3" popover>
+                    <h2>Everyday Rye</h1>
+                        <p>Naturally leavened 100% rye tin loaf. It contains sunflower and flax seeds, along with
+                            freshly
+                            cooked rye berries.</p>
+                        <p>50 DKK</p>
+                        <p>Allergens: Gluten, Dairy, Seeds</p>
+                        <button class="read_more" popovertarget="pop_up3">Luk</button>
+                </div>
+            </div>
+
+
+
+            <div class="product-card">
+                <img src="imgs/imgs_order/brød4.webp" alt="Superseed bread">
+                <h3>Superseed</h3>
+
+                <div class="product_card_pris_knap">
+                    <p>55 DKK</p>
+                    <button class="read_more" popovertarget="pop_up4">Read more</button>
+                    <button class="add">ADD +</button>
+                </div>
+
+                <div id="pop_up4" popover>
+                    <h2>Superseed</h1>
+                        <p>Naturally leavened 100% rye tin loaf. Made with beer, malt sirup, sesame, pumpkin, flax and
+                            sunflower seeds, it contains
+                            more seeds than flour by weight.</p>
+                        <p>55 DKK</p>
+                        <p>Allergens: Gluten, Dairy, Seeds</p>
+                        <button class="read_more" popovertarget="pop_up4">Luk</button>
+                </div>
+            </div>
+
+
+            <div class="product-card">
+                <img src="imgs/imgs_order/brød5.webp" alt="Buns">
+                <h3>Bun</h3>
+
+                <div class="product_card_pris_knap">
+                    <p>16 DKK</p>
+
+                    <button class="read_more" popovertarget="pop_up5">Read more</button>
+                    <button class="add">ADD +</button>
+                </div>
+
+                <div id="pop_up5" popover>
+                    <h2>Bun</h1>
+                        <p>100% sourdough buns, with a bit of wholewheat flour for some extra flavour. We have three
+                            types:
+                            Mixed seeds, Sesame
+                            seeds or Plain Buns.</p>
+                        <p>16 DKK</p>
+                        <p>Allergens: Gluten, Wheat, Seeds</p>
+                        <button class="read_more" popovertarget="pop_up5">Luk</button>
+                </div>
+            </div>
+
+
+            <div class="product-card">
+                <img src="imgs/imgs_order/brød6.webp" alt="Bun with butter and cheese">
+                <h3>Bun With Butter And Cheese</h3>
+
+                <div class="product_card_pris_knap">
+                    <p>39 DKK</p>
+                    <button class="read_more" popovertarget="pop_up6">Read more</button>
+                    <button class="add">ADD +</button>
+                </div>
+
+                <div id="pop_up6" popover>
+                    <h2>Bun With Butter And Cheese</h1>
+                        <p>Our sourdough morning bun, cut in half. Spread with butter on both sides, and pieces of aged
+                            havarti cheese from Them
+                            Mejeri.</p>
+                        <p>39 DKK</p>
+                        <p>Allergens: Gluten, Dairy, Wheat, Seeds</p>
+                        <button class="read_more" popovertarget="pop_up6">Luk</button>
+                </div>
             </div>
 
         </div>
 
-    </section>
 
+        <section class="blue_box">
+
+            <div class="blue_box_billeder">
+                <img src="imgs/imgs_order/poser.webp" alt="Hart Bageri pose">
+                <img src="imgs/imgs_order/brød.webp" alt="Hart Bageri bread">
+                <img src="imgs/imgs_order/sticker.webp" alt="Hart Bageri sticker">
+                <img src="imgs/imgs_order/kopper.webp" alt="Hart Bageri kopper">
+            </div>
+
+
+
+            <div class="blue_box_text">
+                <h2>MADE BY HAND. BAKED WITH HART.</h2>
+                <p>
+                    A little love goes into everything we bake.
+                </p>
+                <div class="knap_bluebox">
+
+                    <a class="knap_bluebox" href="./about.html">OUR STORY</a>
+
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-visit">
+            <h2>COME VISIT US</h2>
+            <a href="./location.html" class="footer-button">SEE LOCATIONS</a>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-brand">
+            <h2>HART</h2>
+            <p>Bageri, est. 2018, Copenhagen</p>
+        </div>
+
+        <div class="footer-links">
+            <div class="footer-column">
+                <h3>MENU</h3>
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./location.html">Locations</a>
+                <a href="./pre_order.html">Pre-order</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>FOLLOW</h3>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">TikTok</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>CONTACT</h3>
+                <a href="mailto:info@hartbageri.com">info@hartbageri.com</a>
+                <a href="tel:+4531111850">+45 31 11 18 50</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© HART BAGERI · PRIVACY · TERMS</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="./menu.js"></script>
 </body>
 
 </html>

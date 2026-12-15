@@ -22,19 +22,21 @@
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styleniko.css">
-    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="./layout.css">
+
 </head>
 
 <body class="location_body">
     <header>
         <div class="logo">
             <a href="index.html">
-                <img src="./imgs/favicon_logo/rød_logo.svg" alt="HARTlogo">
+                <img src="./imgs/favicon_logo/red_logo.svg" alt="HARTlogo">
             </a>
         </div>
 
         <nav>
-            <ul class="menu">
+            <ul class="menu_location">
+                <li><a href="index.html">HOME</a></li>
                 <li><a href="./about.html">ABOUT</a></li>
                 <li><a href="./location.html">LOCATIONS</a></li>
                 <li><a href="./pre_order.html">PRE-ORDER</a></li>
@@ -45,6 +47,7 @@
                 <span class="line"></span>
             </button>
         </nav>
+
     </header>
     <main>
         <div class="grid_location">
@@ -165,33 +168,49 @@
             </div>
         </section>
     </main>
-    <footer>
-        <h2>OUR STORY</h2>
-        <a href="locations.html">ABOUT US</a>
+    <footer class="footer">
+        <div class="footer-visit">
+            <h2>COME VISIT US</h2>
+            <a href="./location.html" class="footer-button">SEE LOCATIONS</a>
+        </div>
 
-        <hr>
+        <div class="footer-divider"></div>
 
-        <h2>HART</h2>
-        <p>Bageri, est. 2018, Copenhagen</p>
+        <div class="footer-brand">
+            <h2>HART</h2>
+            <p>Bageri, est. 2018, Copenhagen</p>
+        </div>
 
-        <h3>MENU</h3>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="locations.html">Locations</a>
-        <a href="pre-order.html">Pre-order</a>
+        <div class="footer-links">
+            <div class="footer-column">
+                <h3>MENU</h3>
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./location.html">Locations</a>
+                <a href="./pre_order.html">Pre-order</a>
+            </div>
 
-        <h3>FOLLOW</h3>
-        <a href="#">Instagram</a>
-        <a href="#">Facebook</a>
-        <a href="#">TikTok</a>
+            <div class="footer-column">
+                <h3>FOLLOW</h3>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">TikTok</a>
+            </div>
 
-        <h3>CONTACT</h3>
-        <a href="mailto:info@hartbageri.com">info@hartbageri.com</a>
-        <a href="tel:+4531111850">+45 31 11 18 50</a>
+            <div class="footer-column">
+                <h3>CONTACT</h3>
+                <a href="mailto:info@hartbageri.com">info@hartbageri.com</a>
+                <a href="tel:+4531111850">+45 31 11 18 50</a>
+            </div>
+        </div>
 
-        <p>© HART BAGERI · PRIVACY · TERMS</p>
+        <div class="footer-bottom">
+            <p>© HART BAGERI · PRIVACY · TERMS</p>
+        </div>
     </footer>
-    <script src="menu.js"></script>
+
+    <!-- JAVASCRIPT -->
+    <script src="./menu.js"></script>
 </body>
 
 </html>
