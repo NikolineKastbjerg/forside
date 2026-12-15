@@ -1,0 +1,573 @@
+/* =================================
+   MOBILE / STANDARD
+================================= */
+
+/* HEADER */
+
+/* Placering af logo og menu øverst på siden */
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  z-index: 10;
+}
+
+/* Logoets størrelse */
+.logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Placering af menuen */
+nav {
+  display: flex;
+  align-items: center;
+}
+
+/* BURGER MENU */
+
+/* Størrelse og placering af de tre streger */
+.burger {
+  width: 30px;
+  height: 20px;
+  display: none;
+  padding: 0;
+}
+
+/* Udseende på de tre streger */
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  margin-bottom: 5px;
+}
+
+/* HERO */
+
+/* Hero-billedets størrelse og placering */
+.hero {
+  position: relative;
+  height: 85vh;
+  margin: 5px;
+  overflow: hidden;
+}
+
+/* Billedet fylder hele hero-sektionen */
+.hero > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Placering af teksten oven på hero-billedet */
+.hero-title {
+  position: absolute;
+  top: 47%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Placering af teksten og det lille logo ved siden af */
+.hero-title-bottom {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+/* Størrelse på det lille logo */
+.hero-title-bottom img {
+  width: 28px;
+  height: auto;
+  margin-bottom: 4px;
+}
+
+/* TICKER */
+
+/* Placering af tekst og logoer i det røde bånd */
+.ticker {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 12px;
+  padding: 7px 8px;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Holder teksten på én linje */
+.ticker p {
+  white-space: nowrap;
+}
+
+/* Størrelse på logoerne i båndet */
+.ticker img {
+  width: 12px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+/* Samler indholdet og får det til at bevæge sig */
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 50s linear infinite;
+}
+
+/* Afstand mellem tekst og logoer */
+.ticker-content {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 24px;
+  padding: 7px 8px;
+}
+
+/* Bestemmer ticker-båndets bevægelse */
+@keyframes ticker-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* OUR STORY */
+
+/* Afstand rundt om indholdet og placering af teksten */
+.story {
+  padding: 65px 20px 15px;
+  text-align: center;
+}
+
+/* Afstand under overskriften */
+.story h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Billedets størrelse og placering */
+.story img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 25px;
+}
+
+/* Placering af brødteksten */
+.story p {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+/* Placering af det sidste tekstafsnit */
+.story p:last-child {
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+/* ALWAYS EVOLVING */
+
+/* Afstand rundt om sektionen */
+.evolving {
+  padding: 35px 20px;
+  text-align: center;
+}
+
+/* Afstand under overskriften */
+.evolving h2 {
+  margin-bottom: 15px;
+}
+
+/* Placering af teksten */
+.evolving p {
+  text-align: center;
+}
+
+/* GALLERY */
+
+/* Billedgalleriets opbygning med to kolonner */
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px 16px;
+  padding: 30px 16px 45px;
+  align-items: start;
+}
+
+/* Billederne fylder hele deres kolonne */
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Afstand under teksten ved billederne */
+.gallery-item p {
+  margin-bottom: 10px;
+}
+
+/* Placering af de enkelte billeder i galleriet */
+.gallery-come {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.gallery-sourdough {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.gallery-denmark {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.gallery-poster {
+  grid-column: 2;
+  grid-row: 2;
+  padding: 10px 20px;
+}
+
+.gallery-wide {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  padding: 10px 15px;
+}
+
+/* Overskriftens placering i galleriet */
+.gallery-heading {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin: 0;
+}
+
+/* Placering af kaffebilledet */
+.gallery-coffee {
+  grid-column: 1;
+  grid-row: 5 / span 2;
+}
+
+/* Placering af det første tegnebillede */
+.gallery-drawing-one {
+  grid-column: 2;
+  grid-row: 5;
+}
+
+/* Placering af det andet tegnebillede */
+.gallery-drawing-two {
+  grid-column: 2;
+  grid-row: 6;
+}
+
+/* FOOTER */
+
+/* Afstand rundt om footeren */
+.footer {
+  padding: 25px 16px;
+}
+
+/* Placering af indholdet under Besøg os */
+.footer-visit {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 25px;
+}
+
+/* Størrelse på den vandrette streg */
+.footer-divider {
+  width: 100%;
+  height: 1px;
+}
+
+/* Afstand rundt om Hart Bageri-navnet og teksten */
+.footer-brand {
+  padding: 15px 0;
+}
+
+/* Links opdelt i tre kolonner */
+.footer-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  gap: 10px;
+  padding: 10px 0 25px;
+}
+
+/* Links placeret under hinanden */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Afstand over teksten nederst i footeren */
+.footer-bottom {
+  padding-top: 10px;
+}
+
+/* MOBILE NAVIGATION */
+
+/* Regler for menuen på skærme under 801px */
+@media (max-width: 800px) {
+  /* Viser burger-menuen */
+  .burger {
+    display: block;
+  }
+
+  /* Skjuler den almindelige menu */
+  .menu {
+    display: none;
+  }
+
+  /* Udseende på den åbne menu */
+  nav.active .menu {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    padding: 25px;
+    list-style: none;
+    min-width: 180px;
+    background-color: var(--blue);
+  }
+
+  /* Udseende på menupunkterne */
+  nav.active .menu a {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    color: var(--cream);
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+}
+
+/* =================================
+   DESKTOP
+================================= */
+
+@media (min-width: 800px) {
+  /* HEADER / MENU */
+
+  /* Afstand rundt om headeren */
+  header {
+    padding: 25px 40px;
+  }
+
+  /* Logoets størrelse på desktop */
+  .logo img {
+    width: 100px;
+  }
+
+  /* Placering af menuen */
+  nav {
+    display: flex;
+    align-items: center;
+  }
+
+  /* Skjuler burger-menuen */
+  .burger {
+    display: none;
+  }
+
+  /* Viser menuens links på én linje */
+  .menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Udseende på menuens links */
+  .menu a {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    color: var(--cream);
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  /* HERO */
+
+  /* Hero-billedets størrelse på desktop */
+  .hero {
+    margin: 8px;
+    height: auto;
+    overflow: visible;
+  }
+
+  /* Billedet vises i sit originale format */
+  .hero > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: initial;
+  }
+
+  /* Større overskrift på desktop */
+  .hero-title h1 {
+    font-size: 7rem;
+    line-height: 0.85;
+  }
+
+  /* Afstand mellem teksten og logoet */
+  .hero-title-bottom {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  /* Større logo ved overskriften */
+  .hero-title-bottom img {
+    width: 50px;
+    height: auto;
+    margin-bottom: 4px;
+    flex-shrink: 0;
+  }
+
+  /* TICKER */
+
+  /* Mere afstand mellem tekst og logoer */
+  .ticker-content {
+    gap: 40px;
+    padding: 12px 8px;
+  }
+
+  /* Større tekst i ticker-båndet */
+  .ticker p {
+    font-size: 14px;
+  }
+
+  /* OUR STORY */
+
+  /* Mere afstand rundt om sektionen */
+  .story {
+    padding: 90px 20px 120px;
+    text-align: center;
+  }
+
+  /* Større overskrift */
+  .story h2 {
+    font-size: 5rem;
+    line-height: 0.85;
+    margin-bottom: 30px;
+  }
+
+  /* Billedets størrelse */
+  .story img {
+    width: 280px;
+    height: auto;
+  }
+
+  /* Brødtekstens størrelse og bredde */
+  .story p {
+    max-width: 400px;
+    margin: 0 auto 12px;
+    text-align: center;
+  }
+
+  /* ALWAYS EVOLVING */
+
+  /* Mere afstand rundt om sektionen */
+  .evolving {
+    padding: 90px 40px;
+    text-align: center;
+  }
+
+  /* Større overskrift */
+  .evolving h2 {
+    font-size: 7rem;
+    line-height: 0.85;
+    margin-bottom: 25px;
+  }
+
+  /* Tekstens størrelse og bredde */
+  .evolving p {
+    font-size: 14px;
+    line-height: 1.5;
+    max-width: 460px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  /* GALLERY */
+
+  /* Billedgalleriet opdeles i tre kolonner */
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px 20px;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 60px 40px;
+    align-items: start;
+  }
+
+  /* Placering af de enkelte billeder */
+  .gallery-come {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .gallery-sourdough {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .gallery-denmark {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .gallery-poster {
+    grid-column: 1;
+    grid-row: 2;
+    padding: 10px 0;
+  }
+
+  /* Størrelse og placering af plakaten */
+  .gallery-poster img {
+    width: 90%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .gallery-wide {
+    grid-column: 2 / 4;
+    grid-row: 2;
+    padding: 10px 0;
+  }
+
+  /* Overskriftens placering */
+  .gallery-heading {
+    grid-column: 2;
+    grid-row: 3;
+    text-align: center;
+  }
+
+  /* Placering af kaffebilledet */
+  .gallery-coffee {
+    grid-column: 1;
+    grid-row: 3 / 5;
+  }
+
+  /* Placering af tegnebillederne */
+  .gallery-drawing-one {
+    grid-column: 2;
+    grid-row: 4;
+  }
+
+  .gallery-drawing-two {
+    grid-column: 3;
+    grid-row: 3 / 5;
+  }
+}
