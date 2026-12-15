@@ -13,6 +13,7 @@ img {
 
 /* Alt teksten med forskellige fonts og styling*/
 
+/*
 h1 {
   font-family: "Londrina Solid", sans-serif;
   font-weight: 400;
@@ -21,6 +22,7 @@ h1 {
   font-size: 80px;
   text-align: center;
 }
+*/
 
 h2 {
   font-family: "Londrina Solid", sans-serif;
@@ -60,8 +62,9 @@ img {
   margin-bottom: 3px;
 }
 
-/***forside stort foto, med tekst og knap Hero****/
+/*** FORSIDE HERO ***/
 
+/*
 .hero {
   display: grid;
 }
@@ -75,6 +78,7 @@ img {
   place-self: center start;
   padding: 15px;
 }
+
 .forsidetekst {
   font-family: "Londrina Solid", sans-serif;
   font-weight: 400;
@@ -92,19 +96,21 @@ img {
   padding: 10px;
   font-size: clamp(0.2rem, 8vw, 1rem);
 }
+
 .forsidefotoknap:hover {
   background: #e55a28a7;
-
-  /* lidt mørkere, når musen er over */
 }
+*/
 
-/*****' gul boks med skrift og pre odreknap**/
+/***** GUL BOKS *****/
 
+/*
 .gulboks {
   background-color: #f2e6a7;
   padding: 30px;
   text-align: center;
 }
+
 .pre-order {
   background-color: #c15840;
   border-radius: 0.8rem;
@@ -118,8 +124,11 @@ img {
 .pre-order:hover {
   background-color: #0b116088;
 }
+*/
 
-/**** p tkest og rundt skrift foto*/
+/**** TEKST OG RUNDT LOGO ****/
+
+/*
 .rundtekst {
   position: relative;
   max-width: 100%;
@@ -134,10 +143,11 @@ img {
     grid-template-columns: 1fr 1fr;
   }
 }
+*/
 
-/**********HEADER OG MEN********/
+/********** HEADER OG MENU **********/
 
-/* Placering af logo og menu */
+/*
 header {
   position: absolute;
   top: 0;
@@ -150,12 +160,12 @@ header {
   z-index: 10;
 }
 
-/* Logoets størrelse */
 .logo img {
   display: block;
   width: 100%;
   height: auto;
 }
+*/
 
 /* Placering af menuen */
 nav {
@@ -165,7 +175,6 @@ nav {
 
 /* BURGER MENU */
 
-/* Størrelse og placering af de tre streger */
 .burger {
   width: 30px;
   height: 20px;
@@ -176,7 +185,6 @@ nav {
   border: none;
 }
 
-/* Udseende og animation på stregerne */
 .burger .line {
   display: block;
   width: 100%;
@@ -188,7 +196,6 @@ nav {
     opacity 0.3s ease;
 }
 
-/* Burger-menuen bliver til et kryds */
 .burger.active .line:nth-child(1) {
   transform: translateY(7px) rotate(45deg);
 }
@@ -204,17 +211,14 @@ nav {
 /* ================================= MOBIL MENU================================= */
 
 @media (max-width: 800px) {
-  /* Viser burger-menuen */
   .burger {
     display: block;
   }
 
-  /* Skjuler den almindelige menu */
   .menu {
     display: none;
   }
 
-  /* Udseende på den åbne menu */
   nav.active .menu {
     display: flex;
     flex-direction: column;
@@ -228,7 +232,6 @@ nav {
     background-color: #0b1160;
   }
 
-  /* Udseende på menupunkterne */
   nav.active .menu a {
     font-family: "IBM Plex Mono", monospace;
     font-size: 12px;
@@ -238,20 +241,20 @@ nav {
   }
 }
 
-/* =================================DESKTOP MENu================================= */
+/* ================================= DESKTOP MENU ================================ */
 
+/*
 @media (min-width: 801px) {
-  /* Afstand rundt om headeren */
   header {
     padding: 25px 40px;
   }
 
-  /* Logoets størrelse */
   .logo img {
     width: 100px;
   }
+*/
 
-  /* Viser menuens links på én linje */
+@media (min-width: 800px) {
   .menu {
     display: flex;
     align-items: center;
@@ -261,7 +264,6 @@ nav {
     padding: 0;
   }
 
-  /* Udseende på menupunkterne */
   .menu a {
     font-family: "IBM Plex Mono", monospace;
     font-size: 11px;
@@ -270,19 +272,18 @@ nav {
     text-transform: uppercase;
   }
 
-  /* Skjuler burger-menuen */
   .burger {
     display: none;
   }
 }
-/* =================================FOOTER ================================= */
+
+/* ================================= FOOTER ================================= */
 
 /* Afstand rundt om footeren */
 .footer {
   padding: 25px 16px;
 }
 
-/* Placering af indholdet under Besøg os */
 .footer-visit {
   display: flex;
   flex-direction: column;
@@ -291,18 +292,20 @@ nav {
   padding-bottom: 25px;
 }
 
-/* Størrelse på den vandrette streg */
 .footer-divider {
   width: 100%;
   height: 1px;
 }
 
-/* Afstand rundt om Hart Bageri-navnet og teksten */
+/* Placering af brandsektionen til venstre */
 .footer-brand {
   padding: 15px 0;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
-/* Links opdelt i tre kolonner */
 .footer-links {
   display: grid;
   grid-template-columns: 1fr 1fr 1.4fr;
@@ -310,34 +313,27 @@ nav {
   padding: 10px 0 25px;
 }
 
-/* Links placeret under hinanden */
 .footer-column {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-/* Afstand over teksten nederst i footeren */
 .footer-bottom {
   padding-top: 10px;
 }
 
-/* Footerens baggrundsfarve og tekstfarve */
 .footer {
   background-color: #0b1160;
   color: #fdfbf0;
 }
 
-/* VISIT SECTION */
-
-/* Overskriften i Visit-sektionen */
 .footer-visit h2 {
   font-family: "Londrina Solid", sans-serif;
   font-size: 2.2rem;
   color: #efe6a3;
 }
 
-/* Udseende på knappen */
 .footer-button {
   display: inline-block;
   background-color: #fdfbf0;
@@ -349,15 +345,11 @@ nav {
   border-radius: 30px;
 }
 
-/* DIVIDER */
-
-/* Farve og gennemsigtighed på skillelinjen */
 .footer-divider {
   background-color: #fdfbf0;
   opacity: 0.3;
 }
 
-/* Brandoverskriftens udseende */
 .footer-brand h2 {
   font-family: "Londrina Solid", sans-serif;
   font-size: 2rem;
@@ -368,12 +360,12 @@ nav {
 .footer-brand p {
   font-family: "Inter", sans-serif;
   font-size: 12px;
-  color: #fdfbf0;
+  color: var(--cream);
+  margin-left: 0;
+  padding-left: 0;
+  text-align: left;
 }
 
-/* FOOTER LINKS */
-
-/* Overskrifter over linkkolonnerne */
 .footer-column h3 {
   font-family: "IBM Plex Mono", monospace;
   font-size: 9px;
@@ -381,7 +373,6 @@ nav {
   color: #fdfbf0;
 }
 
-/* Links i footerens kolonner */
 .footer-column a {
   font-family: "Inter", sans-serif;
   font-size: 10px;
@@ -389,9 +380,281 @@ nav {
   text-decoration: none;
 }
 
-/* Copyright-teksten nederst i footeren */
 .footer-bottom p {
   font-family: "IBM Plex Mono", monospace;
   font-size: 8px;
   color: #fdfbf0;
+}
+
+/* =================================
+   NY FORSIDE STYLING
+   MOBILE FIRST
+================================= */
+
+/* =================================
+   HEADER
+================================= */
+
+/* Placerer headeren oven på hero-billedet */
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  z-index: 10;
+}
+
+/* Logoets bredde og proportioner */
+.logo img {
+  width: 100px;
+  height: auto;
+}
+
+/* =================================
+   HERO
+================================= */
+
+/* Lægger tekst og billede oven på hinanden */
+.hero {
+  position: relative;
+  display: grid;
+  margin: 5px;
+  border: 5px solid #fdfbf0;
+}
+
+/* Placerer hero-indholdet i samme grid-felt */
+.hero img,
+.forsideindhold {
+  grid-area: 1 / 1;
+}
+
+/* Tilpasser billedets bredde til skærmen */
+.hero img {
+  width: 100%;
+  height: auto;
+}
+
+/* Placering af tekst og knap nederst til venstre */
+.forsideindhold {
+  place-self: end start;
+  padding: 20px;
+}
+
+/* Overskriftens skrifttype, farve og størrelse */
+.forsidetekst {
+  font-family: "Londrina Solid", sans-serif;
+  font-weight: 400;
+  color: #fdfbef;
+  font-size: 40px;
+  text-align: left;
+  line-height: 0.95;
+  margin-bottom: 12px;
+}
+
+/* =================================
+   HERO KNAP
+================================= */
+
+/* Knappens farver, skrifttype og form */
+.forsidefotoknap {
+  display: inline-block;
+  background-color: #fdfbef;
+  color: #0b1160;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 30px;
+  margin-top: 5px;
+  transition: background-color 0.3s ease;
+}
+
+/* Ændrer baggrundsfarven ved hover */
+.forsidefotoknap:hover {
+  background-color: #f2e6a7;
+}
+
+/* =================================
+   GUL BOKS
+================================= */
+
+/* Baggrundsfarve og centrering af indhold */
+.gulboks {
+  background-color: #efe6a3;
+  padding: 55px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 25px;
+}
+
+/* Overskriftens skrifttype, farve og størrelse */
+.gulboks h2 {
+  font-family: "Londrina Solid", sans-serif;
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 1;
+  color: #0b1160;
+  max-width: 350px;
+  margin: 0;
+}
+
+/* =================================
+   PRE-ORDER KNAP
+================================= */
+
+/* Knappens farver, skrifttype og afrundede hjørner */
+.pre-order {
+  display: inline-block;
+  background-color: #b85c45;
+  color: #0b1160;
+  font-family: "DM Sans", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 15px 32px;
+  border-radius: 40px;
+}
+
+/* =================================
+   TEKST OG LOGO
+================================= */
+
+/* Centrerer indholdet og skaber afstand mellem elementerne */
+.grid_bund {
+  background-color: #fdfbf0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 50px 35px 60px;
+  gap: 35px;
+}
+
+/* Brødtekstens skrifttype, farve og linjeafstand */
+.grid_bund p {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.5;
+  color: #4f0909;
+  margin: 0;
+}
+
+/* Logoets bredde og proportioner */
+.rundtekst {
+  width: 110px;
+  height: auto;
+  margin: 0;
+}
+
+/* =================================
+   DESKTOP STYLING
+================================= */
+
+@media (min-width: 800px) {
+  /* HEADER – DESKTOP */
+
+  /* Afstand fra skærmens kanter */
+  header {
+    padding: 25px 40px;
+  }
+
+  /* Logoets størrelse */
+  .logo img {
+    width: 100px;
+  }
+  /* =================================
+   HERO
+================================= */
+
+  /* Giver hero-billedet en bredere desktop-proportion */
+  .hero {
+    aspect-ratio: 1.65;
+    margin: 5px;
+    border: 5px solid #fdfbf0;
+    overflow: hidden;
+  }
+
+  /* Fylder hero-containeren med billedet */
+  .hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Placering af tekst og knap til venstre */
+  .forsideindhold {
+    place-self: center start;
+    padding: 5%;
+  }
+
+  /* Overskriftens størrelse på desktop */
+  .forsidetekst {
+    font-size: clamp(42px, 4vw, 64px);
+    margin-bottom: 20px;
+  }
+
+  /* Knapstørrelse på desktop */
+  .forsidefotoknap {
+    font-size: 12px;
+    padding: 10px 16px;
+  }
+
+  /* Reducerer størrelsen på tape-billedet */
+  body > div:has(+ .gulboks) img {
+    width: 98.5%;
+    margin: 0 auto;
+  }
+
+  /* =================================
+   GUL BOKS
+================================= */
+
+  /* Tilpasser den gule boks til desktop */
+  .gulboks {
+    padding: 35px 20px;
+    gap: 25px;
+  }
+
+  /* Gør overskriften større og holder den på én linje */
+  .gulboks h2 {
+    font-size: clamp(42px, 4vw, 52px);
+    max-width: none;
+    white-space: nowrap;
+  }
+
+  /* =================================
+   TEKST OG LOGO
+================================= */
+
+  /* Placerer tekst og logo ved siden af hinanden */
+  .grid_bund {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 6%;
+    gap: 60px;
+  }
+
+  /* Brødtekstens bredde, skrifttype og størrelse */
+  .grid_bund p {
+    flex: 0 1 65%;
+    max-width: 700px;
+    text-align: left;
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  /* Logoets størrelse */
+  .rundtekst {
+    width: 130px;
+    flex-shrink: 0;
+  }
 }
