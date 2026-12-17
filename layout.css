@@ -571,3 +571,92 @@ nav {
     grid-row: 3 / 5;
   }
 }
+
+/******************** LOCATIONS HEADER ********************/
+
+body.location_body > header {
+  position: relative;
+  width: 95%;
+  margin: 0 auto;
+  padding: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fdfbef;
+}
+
+/******************** LOCATIONS BURGER MENU ********************/
+
+/* Burger-knap */
+body.location_body .burger {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 22px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* De tre streger */
+body.location_body .burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #4f0909;
+  transition: 0.3s ease;
+}
+
+/* Mobilmenu */
+@media (max-width: 800px) {
+  body.location_body nav {
+    position: relative;
+  }
+
+  body.location_body .menu {
+    display: none;
+  }
+
+  body.location_body nav.active .menu {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 180px;
+    padding: 25px;
+    list-style: none;
+    background-color: #0b1160;
+    z-index: 20;
+  }
+
+  body.location_body .menu a {
+    color: #fdfbf0;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    text-decoration: none;
+  }
+}
+
+/* Desktopmenu */
+@media (min-width: 801px) {
+  body.location_body .burger {
+    display: none;
+  }
+
+  body.location_body .menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+  }
+
+  body.location_body .menu a {
+    color: #4f0909;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    text-decoration: none;
+  }
+}
