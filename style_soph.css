@@ -4,6 +4,15 @@
   box-sizing: border-box;
 }
 
+
+/* Baggrundsfarve på hele siden  */
+
+body {
+    background-color: #FDFBEF;
+      margin: 0;
+    padding: 0;
+}
+
 /* Alt teksten med forskellige fonts og styling*/
 
 h1 {
@@ -11,7 +20,7 @@ h1 {
   font-weight: 400;
   font-style: normal;
   color: #0b1160;
-  font-size: 80px;
+  font-size: 100px;
   text-align: center;
 }
 
@@ -41,13 +50,18 @@ p {
 
 .preorder_intro p {
   text-align: center;
+  font-size: 20px;
+  margin-top: 50px;
+  margin-bottom: 50px;
 }
 
 .preorder-box {
   background-color: #efe6a3;
-  padding: 25px;
+  padding: 20px;
   margin: 30px 0;
   border-radius: 15px;
+  width: 95%;
+margin: 0 auto 30px;
 }
 
 .preorder_logo {
@@ -57,8 +71,8 @@ p {
 }
 
 .preorder_logo img {
-  width: 75px;
-  height: 70px;
+  width: 100px;
+  height: 85px;
 }
 
 /* Preorder kategorierne */
@@ -67,7 +81,11 @@ p {
   grid-template-columns: 1fr 1fr;
   gap: 12px;
   margin-bottom: 25px;
+  width: 75%;
+  max-width: 1000px;
+  margin: 0 auto 40px;
 }
+
 
 /* Indiviuelle knapper 4 stk (all, bread, pastry & lunch)*/
 .preorder-kategorier button {
@@ -75,7 +93,7 @@ p {
   color: #4f0909;
   border: 2px solid #4f0909;
   border-radius: 50px;
-  padding: 18px 10px;
+ padding: 10px;
   font-size: 16px;
   font-weight: bold;
 }
@@ -106,22 +124,26 @@ p {
   color: #11145a;
 }
 
-.knap_bluebox button:hover {
+.knap_bluebox a:hover {
   background-color: #efe6a3;
   color: #11145a;
 }
 
 /* Produkternes grid i de gule bokse */
 .products {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    width: 95%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 80px;
 }
 
 /* Produkt billeder */
 .product-card img {
   width: 100%;
-  height: 300px;
+  height: auto;
   object-fit: cover;
 }
 
@@ -138,7 +160,7 @@ img {
   border-radius: 15px;
   overflow: hidden;
   min-width: 0;
-  padding-bottom: 15px;
+  padding-bottom: 10px;
 }
 
 /* Blå knapper i de gule bokse*/
@@ -184,35 +206,52 @@ img {
 /* Afstand mellem teksten i de gule bokse*/
 .product-card h3,
 .product-card > p {
-  padding-left: 15px;
-  padding-right: 15px;
+  padding-left: 10px;
+  padding-right: 10px;
+ 
+}
+
+.product-card h3{
+  margin-bottom: 0;
 }
 
 /* Blå box nederst på siden*/
 .blue_box {
   background-color: #94c6f2;
   padding: 25px;
-  margin-top: 40px;
+  margin-top: 10px;
   border-radius: 15px;
   color: #0b1160;
-}
+  width: 95%;
+  margin: 0 auto;
+  margin-bottom: 70px;
 
+}
+ 
 /* Tekst i blå boks nederst på siden*/
 .blue_box_text {
-  padding: 15px;
+  padding: 20px;
   text-align: center;
 }
 
 /* Knap i den blå box nederst på siden*/
-.knap_bluebox button {
+.knap_bluebox a {
+  display: inline-block;
   background-color: #0b1160;
   color: #fdfbef;
   border: 2px solid black;
   border-radius: 50px;
   padding: 10px 10px;
+  margin-top: 15px;
   font-size: 14px;
   cursor: pointer;
   transition: background-color 0.3s ease;
+  text-decoration: none;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-weight: bold;
+
 }
 
 /* Billede slideshow i blå boks*/
@@ -289,7 +328,8 @@ img {
 
   .hand-logo img {
     width: 100%;
-    height: auto;
+    height: 150px;
+    object-fit: cover;
   }
 }
 /* Preorder kategorier og gule bokse med produkter i */
@@ -298,12 +338,18 @@ img {
   .preorder-kategorier {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
-    gap: 30px;
+    gap: 40px;
+    width: 75%;
+    max-width: 1000px;
+    margin: 0 auto 40px;
   }
   .products {
-    display: grid;
+     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 50px;
+    gap: 50px 80px;
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
     padding-bottom: 80px;
   }
 
@@ -324,6 +370,10 @@ img {
     overflow: visible;
     height: 220px;
     padding: 20px;
+      width: 95%;
+  margin: 0 auto;
+  margin-bottom: 120px;
+  margin-top: 60px;
   }
 
   .blue_box_billeder {
@@ -373,4 +423,270 @@ img {
 }
 #pop_up6::backdrop {
   background-color: rgba(0, 0, 0, 0.45);
+}
+
+
+/* =================================
+   BURGER MENU
+================================= */
+
+header {
+    position: relative;
+    background-color: #FDFBEF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 100;
+}
+
+/* Gør burger-menuen klikbar */
+.burger {
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+/* Burger-menuens streger og animation */
+.burger .line {
+  background-color: #4F0909;
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+/* Drejer den øverste streg */
+.burger.active .line:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+/* Skjuler den midterste streg */
+.burger.active .line:nth-child(2) {
+  opacity: 0;
+}
+
+/* Drejer den nederste streg */
+.burger.active .line:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* MENU */
+
+/* Regler for menuen på skærme under 801px */
+@media (max-width: 800px) {
+  /* Viser burger-menuen */
+  .burger {
+    display: block;
+  }
+
+  /* Skjuler den almindelige menu */
+  .menu_location {
+    display: none;
+  }
+
+  /* Udseende på den åbne menu */
+  nav.active .menu_location {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    padding: 25px;
+    list-style: none;
+    min-width: 180px;
+    background-color: #0B1160;
+   
+  }
+
+  /* Udseende på menupunkterne */
+  nav.active .menu_location a {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    color: #FDFBEF;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+}
+
+
+@media (min-width: 800px) {
+  /* HEADER / MENU */
+
+  /* Afstand rundt om headeren */
+  header {
+    padding: 25px 40px;
+  }
+
+  /* Logoets størrelse på desktop */
+  .logo img {
+    width: 100px;
+  }
+
+  /* Placering af menuen */
+  nav {
+    display: flex;
+    align-items: center;
+  }
+
+  /* Skjuler burger-menuen */
+  .burger {
+    display: none;
+  }
+
+  /* Viser menuens links på én linje */
+  .menu_location {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Udseende på menuens links */
+  .menu_location a {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 13px;
+    color: #0B1160;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+/* Footerens baggrundsfarve og tekstfarve */
+.footer {
+  background-color: #0b1160;
+  color: #FDFBEF;
+  width: 100%;
+  margin: 0;
+}
+
+/* VISIT SECTION */
+
+/* Overskriften i Visit-sektionen */
+.footer-visit h2 {
+  font-family: "Londrina Solid", sans-serif;
+  font-size: 2.2rem;
+  color: #efe6a3;
+}
+
+/* Udseende på knappen */
+.footer-button {
+  display: inline-block;
+  background-color: #FDFBEF;
+  color: #0b1160;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 30px;
+}
+
+/* DIVIDER */
+
+/* Farve og gennemsigtighed på skillelinjen */
+.footer-divider {
+  background-color: #FDFBEF;
+  opacity: 0.3;
+}
+
+/* BRAND */
+
+/* Brandoverskriftens udseende */
+.footer-brand h2 {
+  font-family: "Londrina Solid", sans-serif;
+  font-size: 2rem;
+  color: #FDFBEF;
+}
+
+/* Brandtekstens udseende */
+.footer-brand p {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  color: #FDFBEF;
+}
+
+/* FOOTER LINKS */
+
+/* Overskrifter over linkkolonnerne */
+.footer-column h3 {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9px;
+  font-weight: 400;
+  color: #FDFBEF;
+}
+
+/* Links i footerens kolonner */
+.footer-column a {
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  color: #FDFBEF;
+  text-decoration: none;
+}
+
+/* COPYRIGHT */
+
+/* Copyright-teksten nederst i footeren */
+.footer-bottom p {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8px;
+  color:#FDFBEF;
+}
+
+/* FOOTER */
+
+/* Afstand rundt om footeren */
+.footer {
+  padding: 25px 16px;
+}
+
+/* Placering af indholdet under Besøg os */
+.footer-visit {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 25px;
+}
+
+/* Størrelse på den vandrette streg */
+.footer-divider {
+  width: 100%;
+  height: 1px;
+}
+
+/* Afstand rundt om Hart Bageri-navnet og teksten */
+.footer-brand {
+  padding: 15px 0;
+}
+
+/* Links opdelt i tre kolonner */
+.footer-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  gap: 10px;
+  padding: 10px 0 25px;
+}
+
+/* Links placeret under hinanden */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Afstand over teksten nederst i footeren */
+.footer-bottom {
+  padding-top: 10px;
+}
+.footer h2,
+.footer h3,
+.footer p {
+    margin: 0;
 }
