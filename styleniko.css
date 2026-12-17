@@ -27,7 +27,7 @@ img {
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: 270px;
-    margin: 90px 12px 0;
+    margin: 25px 12px 0;
 }
 
 /* Hero-billede */
